@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.0.13",
+    "chat_app": "file:..",
     "cors": "^2.8.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
